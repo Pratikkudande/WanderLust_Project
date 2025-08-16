@@ -1,0 +1,111 @@
+<% layout('/layouts/boilerplate') %>
+<body>
+    <div class="row mt-3">
+      <div class="col-8 offset-2"> 
+       <br><br> 
+    <h3>Enter the Details</h3>
+    
+    <form method="POST" action="/listing" class="needs-validation" novalidate enctype="multipart/form-data">
+        <!-- All the variables are made object fields: object->listing, key->in [] -->
+        <!-- Added Bootstrap classes: form-control, form-label, mb-3 for spacing -->
+        <div class="mb-3">
+            <label for="title" class="form-label">Title</label>
+            <input
+                name="listing[title]"
+                id="title"
+                type="text"
+                class="form-control"
+                required
+                placeholder="Enter Title"
+                
+            >
+             <div class="valid-feedback">Looks good!</div>
+             <div class="invalid-feedback">Enter Correct Details!</div>
+        </div>
+       
+        <div class="mb-3">
+            <label for="description" class="form-label">Description</label>
+            <textarea
+                name="listing[description]"
+                id="description"
+                rows="10"
+                cols="50"
+                class="form-control"
+                required
+                placeholder="Enter description"
+               
+            ></textarea>
+             <div class="valid-feedback">Looks good!</div>
+             <div class="invalid-feedback">Enter Correct Details!</div>
+        </div>
+        
+        
+        <div class="mb-3">
+            <label for="image" class="form-label">Upload Image</label>
+            <input
+                name="listing[image]"
+                id="image"
+                type="file"
+                class="form-control"
+                required
+            >
+        </div>
+       
+        <div class="row">
+            <div class="mb-3 col-md-4">
+                <label for="price" class="form-label">Price</label>
+                <input
+                    name="listing[price]"
+                    id="price"
+                    type="number"
+                    class="form-control"
+                    required
+                    placeholder="Enter Price"
+                    
+                >
+                <div class="valid-feedback">Looks good!</div>
+                <div class="invalid-feedback">Enter Correct Details!</div>
+            </div>
+             
+            <div class="mb-3 col-md-8">
+                <label for="country" class="form-label">Country</label>
+                <input
+                    name="listing[country]"
+                    id="country"
+                    type="text"
+                    class="form-control"
+                    required
+                    placeholder="Enter Country"
+                    
+                >
+                <div class="valid-feedback">Looks good!</div>
+                <div class="invalid-feedback">Enter Correct Details!</div>
+            </div>
+               
+        </div>
+        <div class="mb-3">
+            <label for="location" class="form-label">Location</label>
+            <input
+                name="listing[location]"
+                id="location"
+                type="text"
+                class="form-control"
+                required
+                placeholder="Enter Location"
+              
+            >
+               <div class="valid-feedback">Looks good!</div>
+               <div class="invalid-feedback">Enter Correct Details!</div>
+        </div>
+              
+         
+         
+        <div class="mb-3 mt-3">
+            <button class="btn btn-primary add-btn" type="submit">Add</button>
+        </div>
+        <br><br>
+    </form>
+    </div>
+    </div>
+
+</body>
